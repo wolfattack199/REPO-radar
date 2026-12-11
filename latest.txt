@@ -1,0 +1,5 @@
+# Repo Radar auto-update. Signed, so don't edit by hand.
+version=1.17.0
+file=RepoRadar-1.17.0.dll
+sha256=a121453fa93548059033141f7e241214a42595ea26b58584179810c462608176
+sig=qnTKbaBqwC/mmmHi2mswHHNbf4yHJwNQOcLgeUXS9Q2STtVB3Nqn64qFuydg0BhNxTDP73vY6xE3Caivpn76thLM1xUZmxfcSyDl6PGysuRFxDHfV0WVPwxrulanVIPKvMPDrCS1r2+kpET2aufsEI9F3oKiYUzt7b23zchHTPN7Q2uAyJ6BvXI8hXQ7wBvfIZKv9Y4BljCXqnyuoMZpP96V5YkQIPKeES2urEDySVYlw3b2pn9BYoVR82V57tvIjnB/WdANoJwIU+dW0dyDPtya+bCgMMRgu19txrHC6Q4FpAyHaZgmUHsIt/HHqFVi3Q6hpoVlp9oBviWqoiDKdw==
